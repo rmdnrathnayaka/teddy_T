@@ -24,7 +24,7 @@ svg{display:block;width:200px;margin:auto;transition:filter .6s}
 </head>
 <body>
 <main>
-<h1>I heard today isn’t being very kind to you.</h1>
+<h1>Thihansa..  today isn’t being very kind to you.</h1>
 <button id="b" aria-label="Hug the teddy"><svg viewBox="0 0 200 220" aria-hidden="true"><g fill="#b9825a"><circle cx="55" cy="38" r="25"/><circle cx="145" cy="38" r="25"/><ellipse cx="42" cy="140" rx="22" ry="36" transform="rotate(30 42 140)"/><ellipse cx="158" cy="140" rx="22" ry="36" transform="rotate(-30 158 140)"/><ellipse cx="100" cy="155" rx="55" ry="55"/><circle cx="63" cy="196" r="23"/><circle cx="137" cy="196" r="23"/><circle cx="100" cy="75" r="56"/></g><g fill="#efd4b5"><circle cx="55" cy="38" r="12"/><circle cx="145" cy="38" r="12"/><ellipse cx="100" cy="94" rx="27" ry="21"/><circle cx="63" cy="198" r="11"/><circle cx="137" cy="198" r="11"/></g><g fill="#3b2440"><circle cx="78" cy="68" r="6"/><circle cx="122" cy="68" r="6"/><ellipse cx="100" cy="86" rx="10" ry="7"/></g><path d="M88 101q12 10 24 0" fill="none" stroke="#3b2440" stroke-width="3" stroke-linecap="round"/><text id="f" x="100" y="170" text-anchor="middle" font-size="48" fill="#d65a7a">♡</text></svg></button>
 <p id="note" aria-live="polite">Tap the teddy for a warm hug.</p>
 </main>
